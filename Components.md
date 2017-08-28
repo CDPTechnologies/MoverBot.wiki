@@ -5,3 +5,6 @@
 * ZK-2 Smart car chassis
 * breadboard
 * Jumper wires
+
+# Additional Components
+* Soldering tools
