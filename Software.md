@@ -32,7 +32,7 @@
 `user:pi
 password:raspberry`  
 ![](http://i.imgur.com/kjUPfJO.png)  
-Select the device for Peltier control which is the RPI that controls the box.  
+Select the device for Robot which is the RPI that controls the platform.  
 Make sure to select toolkit as raspbian Jessie.  
 If you don't have the kit refer [here](https://github.com/CDPTechnologies/WeatherStation/wiki/WeatherStation-setup#kit)  
 ![](http://i.imgur.com/e8r5ou8.png)
