@@ -1,1 +1,3 @@
-Welcome to electronics
+# Electronics
+## Wiring
+![](http://i.imgur.com/PsmPPsd.png)
