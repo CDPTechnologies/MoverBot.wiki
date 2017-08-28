@@ -5,6 +5,7 @@
 * ZK-2 Smart car chassis
 * breadboard
 * Jumper wires
+* Additional Screws and bolts for Raspberry Pi attachment.
 
 # Additional Components
 * Soldering tools
