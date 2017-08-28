@@ -4,7 +4,7 @@ Welcome to the MoverBot wiki!
 ## Introduction  
 The object of this project is to create a moving platform with Raspberry PI.
   
-This project uses [CDP Studio](http://cdpstudio.com/) in conjunction with CDP Framework to easily solve this problem. Check the [components](https://github.com/CDPTechnologies/CoolerBox/wiki/Components) page for the components suggested in this project.   
+This project uses [CDP Studio](http://cdpstudio.com/) in conjunction with CDP Framework to easily solve this problem. Check the [components](https://github.com/CDPTechnologies/MoverBot/wiki/Components) page for the components suggested in this project.   
   
 You can switch out components if needed. The system will work fine if it's correctly connected and acknowledges electrical limitations for certain components.
 
