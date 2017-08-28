@@ -6,4 +6,4 @@
 Read the manual for the assembly.  
 
 ![](http://i.imgur.com/pyeaN3K.jpg)
-Place the raspberry pi under the chassis.
+Place the raspberry pi under the chassis and breadboard on the top.
