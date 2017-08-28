@@ -7,8 +7,9 @@ The object of this project is to create a moving platform with Raspberry PI.
 This project uses [CDP Studio](http://cdpstudio.com/) in conjunction with CDP Framework to easily solve this problem. Check the [components](https://github.com/CDPTechnologies/MoverBot/wiki/Components) page for the components suggested in this project.   
 
 ## Additional Info  
-PlatformRobot is the library for the main system control application  
-RbControl controls the moving platform.
+Robot controls the moving platform. 
+RbControl is the library for controlling motors.
+GUI is for the Graphical User Interface
 
 System offers moving functions
 * 360 spin
