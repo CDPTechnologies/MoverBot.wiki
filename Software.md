@@ -18,7 +18,9 @@
 
 **Commands**  
 * Commandline for manual control  
-* Script file for more advanced control
+* Script file for more advanced control  
+
+**Script File requires the path of the file as an input**
 
 ### Setting the devices
 
