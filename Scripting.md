@@ -3,7 +3,7 @@ You can write short "programs" for the mover bot which will help you coordinate 
 
 ## Notes
 The File extension is ".cdp".  
-Other extensions or no extensions won't work.  
+**Other extensions or no extensions won't work.  **
 
 ## Commands  
 moveUp Time    
