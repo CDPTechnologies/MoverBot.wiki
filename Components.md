@@ -6,6 +6,7 @@
 * breadboard
 * Jumper wires
 * Additional Screws and bolts for Raspberry Pi attachment.
+* Battery Pack
 
 # Additional Components
 * Soldering tools
