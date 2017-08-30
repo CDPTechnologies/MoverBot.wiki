@@ -28,7 +28,7 @@
 ***Find the IP of the Raspberry Pi.***  
 *If you don't know the IP of your Raspberry Pi.*  
 *Use network scanner to determine the IP or refer to the other*
-[Guide](https://github.com/CDPTechnologies/WeatherStation/wiki/Raspberry-PI-setup#network-configuration)  
+[Guide](https://github.com/CDPTechnologies/WeatherStation/wiki/Software#network-configuration)  
 ![](http://i.imgur.com/RIi1xJ7.png)
 *Find the RPI and enter the default passwords.*  
 `user:pi
@@ -36,7 +36,7 @@ password:raspberry`
 ![](http://i.imgur.com/kjUPfJO.png)  
 Select the device for Robot which is the RPI that controls the platform.  
 Make sure to select toolkit as raspbian Jessie.  
-If you don't have the kit refer [here](https://github.com/CDPTechnologies/WeatherStation/wiki/WeatherStation-setup#kit)  
+If you don't have the kit refer [here](https://github.com/CDPTechnologies/WeatherStation/wiki/Software#kit)  
 ![](http://i.imgur.com/e8r5ou8.png)
 
 # Running
